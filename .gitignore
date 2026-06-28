@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+db.sqlite3
+*.sqlite3
+
+# Virtual Environment
+venv/
+.env
+
+# Node
+frontend/node_modules/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
